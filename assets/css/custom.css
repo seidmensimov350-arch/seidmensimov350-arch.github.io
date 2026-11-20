@@ -1,0 +1,405 @@
+/* LW9 custom styles - Said Mansimov */@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap");
+
+:root {
+  --default-font: "Inter", sans-serif;
+  --heading-font: "Montserrat", sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.hero .hero-content h1 {
+  font-size: 3.2rem;
+  font-weight: 800;
+}
+
+.section-title h2 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.section-title h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  margin: 14px auto 0;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #1387c1, #2dd4bf);
+}
+
+.about .intro-content .headline {
+  font-weight: 600;
+}
+
+.resume .resume-item .resume-title {
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.resume .resume-item article h4,
+.portfolio .portfolio-card .portfolio-info h4 {
+  color: #9fd8f5;
+  font-size: 1.15rem;
+}
+
+@media (max-width: 768px) {
+  .hero .hero-content h1 {
+    font-size: 2.3rem;
+  }
+
+  .section-title h2 {
+    font-size: 2rem;
+  }
+}
+
+main p {
+  font-size: 1.02rem;
+  line-height: 1.75;
+}
+
+.hero .hero-content p,
+.about .intro-content .lead {
+  color: #cdd9df;
+  border-left: 3px solid var(--accent-color);
+  padding-left: 18px;
+}
+
+.hero .hero-actions .btn {
+  border-radius: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.9rem;
+}
+
+.hero .hero-actions .btn.btn-primary {
+  background: linear-gradient(135deg, #1387c1, #0b6a99);
+  border-color: transparent;
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(19, 135, 193, 0.35);
+}
+
+.hero .hero-actions .btn.btn-primary:hover {
+  background: linear-gradient(135deg, #1a9be0, #0e6fa3);
+  border-color: transparent;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(19, 135, 193, 0.5);
+}
+
+.hero .hero-actions .btn.btn-primary:active {
+  border-color: transparent;
+  transform: translateY(1px) scale(0.97);
+  box-shadow: 0 3px 8px rgba(19, 135, 193, 0.4);
+}
+
+.hero .hero-actions .btn.btn-outline {
+  color: #9fd8f5;
+  border-color: #1387c1;
+  border-style: dashed;
+}
+
+.hero .hero-actions .btn.btn-outline:hover {
+  background: rgba(19, 135, 193, 0.15);
+  border-style: solid;
+  color: #ffffff;
+}
+
+.hero .hero-actions .btn.btn-outline:active {
+  border-color: #1387c1;
+  transform: scale(0.97);
+}
+
+.about .intro-content .cta-group .btn-ghost {
+  padding: 12px 22px;
+  border-radius: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.about .intro-content .cta-group .btn-ghost:hover {
+  background: linear-gradient(135deg, #1a9be0, #0e6fa3);
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+.about .intro-content .cta-group .btn-ghost:active {
+  transform: scale(0.97);
+}
+
+.contact .contact-form .btn {
+  background: linear-gradient(135deg, #1387c1, #0b6a99);
+  color: #ffffff;
+  border-radius: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+}
+
+.contact .contact-form .btn:hover {
+  background: linear-gradient(135deg, #1a9be0, #0e6fa3);
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(19, 135, 193, 0.4);
+}
+
+.contact .contact-form .btn:active {
+  color: #ffffff;
+  border-color: transparent;
+  transform: scale(0.97);
+}
+
+main p a,
+main li a,
+.footer .credits a {
+  color: #8fd3f5;
+  text-decoration: underline;
+  text-decoration-color: rgba(143, 211, 245, 0.4);
+  text-underline-offset: 4px;
+}
+
+main p a:hover,
+main li a:hover,
+.footer .credits a:hover {
+  color: #ffffff;
+  text-decoration-color: #2dd4bf;
+}
+
+main p a:active,
+main li a:active,
+.footer .credits a:active {
+  color: #2dd4bf;
+}
+
+.services .service-link {
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+}
+
+.services .service-link:hover {
+  color: #2dd4bf;
+}
+
+.about.section {
+  padding: 90px 0 40px;
+}
+
+.about .intro-content {
+  padding: 36px 40px;
+  background: var(--surface-color);
+  border: 1px solid rgba(19, 135, 193, 0.25);
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+.about .profile-figure .profile-photo {
+  border: 3px solid rgba(19, 135, 193, 0.6);
+  border-radius: 24px;
+}
+
+.skills.section {
+  padding: 40px 0 90px;
+}
+
+.skills .skill-box {
+  padding: 28px 24px;
+  border: 1px solid rgba(19, 135, 193, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.resume.section {
+  padding: 90px 0;
+}
+
+.resume .resume-item {
+  padding: 30px 32px;
+  margin-bottom: 2.5rem;
+  background: var(--surface-color);
+  border: 1px solid rgba(19, 135, 193, 0.2);
+  border-radius: 18px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+}
+
+.resume .resume-item article {
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px dashed rgba(231, 242, 247, 0.12);
+}
+
+.resume .resume-item article:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.portfolio.section {
+  padding: 90px 0;
+}
+
+.portfolio .portfolio-filters {
+  gap: 14px;
+  margin-bottom: 50px;
+}
+
+.portfolio .portfolio-card {
+  margin-bottom: 20px;
+  border: 1px solid rgba(19, 135, 193, 0.25);
+  border-radius: 18px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+.portfolio .portfolio-card .portfolio-info {
+  padding: 24px 26px 26px;
+}
+
+.header {
+  --background-color: rgba(16, 26, 32, 0.85);
+  padding: 10px 0;
+  border-bottom: 2px solid rgba(19, 135, 193, 0.35);
+  backdrop-filter: blur(10px);
+}
+
+.scrolled .header {
+  --background-color: rgba(11, 20, 25, 0.95);
+}
+
+@media (min-width: 1200px) {
+  .navmenu > ul > li {
+    padding: 10px 6px;
+  }
+
+  .navmenu > ul > li > a {
+    padding: 6px 14px;
+    border-radius: 8px;
+  }
+
+  .navmenu > ul > li > a:before {
+    display: none;
+  }
+
+  .navmenu li:hover > a,
+  .navmenu .active,
+  .navmenu .active:focus {
+    color: #ffffff;
+    background: rgba(19, 135, 193, 0.25);
+  }
+}
+
+.scroll-top {
+  width: 50px;
+  height: 50px;
+  right: 24px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #14a38b, #0b6a99);
+  box-shadow: 0 8px 22px rgba(20, 163, 139, 0.35);
+}
+
+.scroll-top.active {
+  bottom: 24px;
+}
+
+.scroll-top:hover {
+  background: linear-gradient(135deg, #0b6a99, #14a38b);
+  transform: translateY(-3px);
+}
+
+.services .col-lg-6 > ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.services .col-lg-6 > ul > li {
+  position: relative;
+  padding: 8px 0 8px 32px;
+}
+
+.services .col-lg-6 > ul > li::before {
+  content: "\2714";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  color: #2dd4bf;
+  font-weight: 700;
+}
+
+.services ol {
+  list-style: none;
+  padding-left: 0;
+  counter-reset: step;
+}
+
+.services ol > li {
+  position: relative;
+  padding: 10px 0 10px 48px;
+  counter-increment: step;
+}
+
+.services ol > li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1387c1, #0b6a99);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.services ol ul {
+  list-style: none;
+  margin: 10px 0 4px;
+  padding: 10px 16px;
+  background: rgba(45, 212, 191, 0.08);
+  border-left: 3px solid #2dd4bf;
+  border-radius: 0 8px 8px 0;
+}
+
+.services ol ul li {
+  position: relative;
+  padding: 4px 0 4px 22px;
+  font-size: 0.95rem;
+  color: #cdd9df;
+}
+
+.services ol ul li::before {
+  content: "\2013";
+  position: absolute;
+  left: 4px;
+  color: #2dd4bf;
+}
+
+.services .table-responsive {
+  border-radius: 12px;
+}
+
+.services .table th,
+.services .table td {
+  padding: 14px 18px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.services .table thead th {
+  background-color: #0b6a99;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.85rem;
+}
+
+.services .table tbody tr:nth-child(even) > td {
+  background-color: rgba(19, 135, 193, 0.08);
+}
