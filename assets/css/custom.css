@@ -805,3 +805,33 @@ main li a:active,
   font-weight: 700;
   color: #2dd4bf;
 }
+
+.contact .contact-form .rating-question {
+  flex-wrap: wrap;
+}
+
+.contact .contact-form .form-control.is-invalid {
+  border-color: #ef4444;
+}
+
+.contact .contact-form .field-error {
+  width: 100%;
+  margin-top: 6px;
+  font-size: 0.85rem;
+  color: #f87171;
+}
+
+.contact .contact-form .field-error:empty {
+  display: none;
+}
+
+.contact .contact-form .btn.btn-clear {
+  margin-left: 12px;
+  background: transparent;
+  border: 1px solid rgba(231, 242, 247, 0.3);
+}
+
+.contact .contact-form .btn.btn-clear:hover {
+  background: rgba(231, 242, 247, 0.08);
+  box-shadow: none;
+}
