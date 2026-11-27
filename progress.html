@@ -83,7 +83,7 @@
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <!-- XP, level, rank and progress bar -->
+               <!-- XP, level, rank and progress bar -->
         <div class="cp-overview">
           <div class="cp-user">
             <i class="bi bi-mortarboard"></i>
@@ -96,25 +96,25 @@
           <div class="cp-info">
             <div class="cp-info-box">
               <span>Total XP</span>
-              <strong>135 XP</strong>
+              <strong id="totalXp">0 XP</strong>
             </div>
             <div class="cp-info-box">
               <span>Level</span>
-              <strong>Level 2</strong>
+              <strong id="levelValue">Level 1</strong>
             </div>
             <div class="cp-info-box">
               <span>Rank</span>
-              <strong>Trainee</strong>
+              <strong id="rankValue">Beginner</strong>
             </div>
           </div>
 
           <div class="cp-progress">
             <div class="cp-progress-header">
-              <span>Progress to Level 3</span>
-              <span>90% (135 / 150 XP)</span>
+              <span id="progressLabel">Progress to Level 2</span>
+              <span id="progressText">0% (0 / 50 XP)</span>
             </div>
             <div class="cp-bar">
-              <div class="cp-bar-fill"></div>
+              <div class="cp-bar-fill" id="progressFill"></div>
             </div>
           </div>
         </div>
@@ -126,21 +126,21 @@
             <i class="bi bi-stack"></i>
             <div>
               <span>Total Skills</span>
-              <strong>7</strong>
+              <strong id="totalSkills">0</strong>
             </div>
           </div>
           <div class="cp-stat">
             <i class="bi bi-check-circle"></i>
             <div>
               <span>Completed Skills</span>
-              <strong>3</strong>
+              <strong id="completedSkills">0</strong>
             </div>
           </div>
           <div class="cp-stat">
             <i class="bi bi-bar-chart"></i>
             <div>
               <span>Completion Rate</span>
-              <strong>43%</strong>
+              <strong id="completionRate">0%</strong>
             </div>
           </div>
         </div>
@@ -154,90 +154,33 @@
           <div class="cp-column cp-planned">
             <div class="cp-column-header">
               <h4><i class="bi bi-calendar3"></i> Planned</h4>
-              <span>2 skills</span>
+              <span id="plannedCount">0 skills</span>
             </div>
-            <div class="cp-card">
-              <h5>Docker</h5>
-              <div class="cp-card-footer">
-                <span class="cp-status">Planned</span>
-                <span class="cp-xp">70 XP</span>
-              </div>
-            </div>
-            <div class="cp-card">
-              <h5>AWS Fundamentals</h5>
-              <div class="cp-card-footer">
-                <span class="cp-status">Planned</span>
-                <span class="cp-xp">80 XP</span>
-              </div>
-            </div>
+            <div class="cp-cards" id="plannedCards"></div>
           </div>
 
           <div class="cp-column cp-inprogress">
             <div class="cp-column-header">
               <h4><i class="bi bi-arrow-repeat"></i> In Progress</h4>
-              <span>2 skills</span>
+              <span id="inProgressCount">0 skills</span>
             </div>
-            <div class="cp-card">
-              <h5>Computer Networks</h5>
-              <div class="cp-card-footer">
-                <span class="cp-status">In Progress</span>
-                <span class="cp-xp">60 XP</span>
-              </div>
-            </div>
-            <div class="cp-card">
-              <h5>Python Scripting</h5>
-              <div class="cp-card-footer">
-                <span class="cp-status">In Progress</span>
-                <span class="cp-xp">55 XP</span>
-              </div>
-            </div>
+            <div class="cp-cards" id="inProgressCards"></div>
           </div>
 
           <div class="cp-column cp-completed">
             <div class="cp-column-header">
               <h4><i class="bi bi-check2-circle"></i> Completed</h4>
-              <span>3 skills</span>
+              <span id="completedCount">0 skills</span>
             </div>
-            <div class="cp-card">
-              <h5>Linux Basics</h5>
-              <div class="cp-card-footer">
-                <span class="cp-status">Completed</span>
-                <span class="cp-xp">50 XP</span>
-              </div>
-            </div>
-            <div class="cp-card">
-              <h5>Git and GitHub</h5>
-              <div class="cp-card-footer">
-                <span class="cp-status">Completed</span>
-                <span class="cp-xp">40 XP</span>
-              </div>
-            </div>
-            <div class="cp-card">
-              <h5>HTML and CSS</h5>
-              <div class="cp-card-footer">
-                <span class="cp-status">Completed</span>
-                <span class="cp-xp">45 XP</span>
-              </div>
-            </div>
+            <div class="cp-cards" id="completedCards"></div>
           </div>
 
-        </div><!-- End Skill Kanban Board -->
+        </div><!-- End Skill Kanban Board --> 
 
       </div>
 
     </section><!-- /Competency Progress Section -->
 
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Starter Section</h2>
-        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up">
-        <p>Use this page as a starter for your own custom pages.</p>
-      </div>
-
-    </section><!-- /Starter Section Section -->
 
   </main>
 
@@ -284,6 +227,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+    <script src="assets/js/progress.js"></script>
 
 </body>
 

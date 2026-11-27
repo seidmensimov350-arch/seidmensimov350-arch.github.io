@@ -835,3 +835,25 @@ main li a:active,
   background: rgba(231, 242, 247, 0.08);
   box-shadow: none;
 }
+
+.competency .cp-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.competency .cp-select {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  color: var(--default-color);
+  background-color: var(--background-color);
+  border: 1px solid rgba(231, 242, 247, 0.15);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.competency .cp-select:focus {
+  outline: none;
+  border-color: var(--accent-color);
+}
