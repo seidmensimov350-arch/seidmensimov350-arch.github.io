@@ -157,9 +157,44 @@ function updateModule() {
   updateStatistics();
 }
 
+const storageKey = "skillStatuses";
+
+function saveSkills() {
+  const savedStatuses = skills.map(function (skill) {
+    return { name: skill.name, status: skill.status };
+  });
+  localStorage.setItem(storageKey, JSON.stringify(savedStatuses));
+}
+
+function loadSkills() {
+  const savedData = localStorage.getItem(storageKey);
+
+  if (savedData === null) {
+    return;
+  }
+
+  try {
+    const savedStatuses = JSON.parse(savedData);
+
+    savedStatuses.forEach(function (saved) {
+      const skill = skills.find(function (item) {
+        return item.name === saved.name;
+      });
+
+      if (skill && statuses.includes(saved.status)) {
+        skill.status = saved.status;
+      }
+    });
+  } catch (error) {
+    localStorage.removeItem(storageKey);
+  }
+}
+
 function changeSkillStatus(index, newStatus) {
   skills[index].status = newStatus;
+  saveSkills();
   updateModule();
 }
 
+loadSkills();
 updateModule();
